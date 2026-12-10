@@ -1,0 +1,12 @@
+{
+"id":"bridge","after":8,"title":"Between the Testaments","subtitle":"About 400 years of background","dates":"c. 430 BC – c. 5 BC","background":true,
+"label":"Background history, not scripture",
+"paragraphs":[
+"The Old Testament closes with the Jews back in their land under Persian rule. The New Testament opens about four centuries later, and the world has changed.",
+"Persian rule (to 332 BC): Judea is a small province of the Persian Empire, centred on the rebuilt temple in Jerusalem.",
+"Greek rule (332–167 BC): Alexander the Great conquers Persia. After his death his generals split the empire. Judea is ruled first by the Ptolemies of Egypt and then by the Seleucids of Syria. Greek language and culture spread, and the Hebrew Scriptures are translated into Greek (the Septuagint).",
+"Jewish independence (167–63 BC): The Seleucid king Antiochus IV bans Jewish practices and defiles the temple. The Maccabees lead a revolt and rededicate the temple in 164 BC, the origin of Hanukkah. Their descendants, the Hasmoneans, rule an independent Jewish state.",
+"Roman rule (from 63 BC): The Roman general Pompey takes Jerusalem. Rome later makes Herod the Great king of Judea; he rebuilds the temple on a grand scale. Groups known from the Gospels take shape in this period: Pharisees, Sadducees, scribes and synagogues.",
+"By the time Jesus is born, Judea is ruled by a Roman client king, Greek is the common language of the eastern Mediterranean, Roman roads connect the empire, and many Jews are waiting for God to act."
+]
+}
